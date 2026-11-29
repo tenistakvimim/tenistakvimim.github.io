@@ -14,27 +14,28 @@
 
   <section class="hero">
     <h1>Gizlilik Politikası</h1>
-    <p>Son güncelleme: 25 Kasım 2026</p>
+    <p>Son güncelleme: 29 Kasım 2026</p>
   </section>
 
   <section class="card">
     <h2>Kısa hâli</h2>
     <ul>
-      <li>Kulüplerin, liglerin, maçların, skorların ve hatırlatmaların <b>yalnızca telefonunda</b> durur.</li>
+      <li>Kulüplerin, liglerin, maçların, skorların ve hatırlatmaların <b>telefonunda</b> durur. Apple ile giriş yapmazsan sunucuya gitmez.</li>
       <li><b>Ortak takım</b> özelliğini kullanırsan, takımın maçları takım arkadaşlarınla paylaşılabilsin diye sunucuda tutulur.</li>
-      <li>E-posta, telefon numarası ya da konum istemez. Reklam, analitik ve takip yoktur.</li>
+      <li><b>Apple ile giriş</b> isteğe bağlıdır. Giriş yaparsan takvimin yedeklenebilsin diye hesabına kaydedilir.</li>
+      <li>Telefon numarası ya da konum istemez. Reklam, analitik ve takip yoktur.</li>
     </ul>
   </section>
 
   <section class="card">
-    <h2>Yalnızca cihazında kalanlar</h2>
+    <h2>Cihazında kalanlar</h2>
     <ul>
       <li>Seçtiğin kulüpler, ligler ve takımlar</li>
       <li>Kendi eklediğin maçlar, skorlar, notlar ve “Oynuyorum / Oynamıyorum / Belirsiz” işaretlerin</li>
       <li>Hatırlatmaların (bildirimler telefonunda zamanlanır, sunucudan gönderilmez)</li>
-      <li>Kulüp logosu olarak seçtiğin fotoğraflar — uygulama fotoğraf kitaplığına yalnızca sen bir fotoğraf seçtiğinde erişir ve seçtiğin fotoğrafı hiçbir yere yüklemez</li>
+      <li>Kulüp logosu olarak seçtiğin fotoğraflar — uygulama fotoğraf kitaplığına yalnızca sen bir fotoğraf seçtiğinde erişir; seçtiğin fotoğraf yalnızca Apple ile giriş yaptıysan takvim yedeğinle birlikte saklanır</li>
     </ul>
-    <p class="muted">Uygulamayı silersen bu veriler de silinir.</p>
+    <p class="muted">Apple ile giriş yapmadıysan, uygulamayı silince bu veriler de silinir.</p>
   </section>
 
   <section class="card">
@@ -52,9 +53,19 @@
   </section>
 
   <section class="card">
+    <h2>Apple ile giriş yaparsan</h2>
+    <p>Ayarlar → Hesap bölümünden Apple ile giriş yapmak isteğe bağlıdır. Giriş yaparsan uygulama şunları sunucuya kaydeder:</p>
+    <h3>Apple hesabından gelenler</h3>
+    <p>Apple’ın uygulamaya verdiği kullanıcı kimliği ve e-posta adresi. “E-postamı gizle” seçersen bu, Apple’ın verdiği gizli bir adrestir. Adını paylaşırsan görünen ad olarak kullanılabilir.</p>
+    <h3>Takvim yedeğin</h3>
+    <p>Kulüplerin, liglerin, maçların, skorların, kadro işaretlerin ve ayarların. Telefon değiştirdiğinde ya da uygulamayı yeniden kurduğunda geri yüklemek için tutulur. Yedeğini yalnızca sen görebilirsin.</p>
+    <p class="muted">Kulüp logosu olarak seçtiğin fotoğraflar da yedeğe eklenir.</p>
+  </section>
+
+  <section class="card">
     <h2>Verini kim işliyor</h2>
     <ul>
-      <li><b>Supabase</b> — ortak takım verilerinin tutulduğu veritabanı ve anonim hesap hizmeti.</li>
+      <li><b>Supabase</b> — ortak takım verilerinin ve takvim yedeğinin tutulduğu veritabanı ve hesap hizmeti.</li>
       <li><b>Expo (EAS Update)</b> — uygulama kendi güncellemelerini buradan indirir. Bu isteklerde senin hakkında bilgi değil, uygulamanın sürümü ve platform bilgisi yer alır.</li>
       <li><b>Apple</b> — uygulamayı App Store ve TestFlight üzerinden dağıtır; Apple’ın kendi gizlilik politikası geçerlidir.</li>
     </ul>
@@ -71,7 +82,7 @@
     <ul>
       <li><b>Takımdan ayrıl</b> dediğinde o takımdaki üyeliğin sunucudan silinir; maçlar telefonunda kişisel maç olarak kalır.</li>
       <li>Kaptan <b>Takımı sil</b> dediğinde takım, üyelikler ve takım maçları sunucudan silinir; maçlar herkesin telefonunda kişisel maç olarak kalır.</li>
-      <li>Görünen adın ve anonim hesabın, sen silinmesini isteyene kadar saklanır.</li>
+      <li>Görünen adın, hesabın ve takvim yedeğin, sen silene kadar saklanır.</li>
     </ul>
   </section>
 
@@ -80,7 +91,8 @@
     <ul>
       <li>Ortak takımı hiç kullanmazsan sunucuya hiçbir şey gitmez.</li>
       <li>Uygulamada <b>Kulüpler → Ortak takım → Takımdan ayrıl</b> ile bir takımdan çıkabilirsin; kaptansan <b>Takımı sil</b> ile takımı tamamen silebilirsin.</li>
-      <li>Anonim hesabının ve sunucudaki tüm verilerinin silinmesini istersen <a href="mailto:kmertcansdev@gmail.com?subject=Tenis%20Takvimim%20veri%20silme">kmertcansdev@gmail.com</a> adresine yaz; takım kodunu ve görünen adını belirtmen yeterli.</li>
+      <li>Apple ile giriş yaptıysan <b>Ayarlar → Hesap → Hesabı sil</b> ile hesabını, yedeğini, takım üyeliklerini ve kaptanı olduğun takımları uygulamadan kalıcı olarak silebilirsin.</li>
+      <li>Giriş yapmadıysan anonim hesabının ve sunucudaki tüm verilerinin silinmesini istersen <a href="mailto:kmertcansdev@gmail.com?subject=Tenis%20Takvimim%20veri%20silme">kmertcansdev@gmail.com</a> adresine yaz; takım kodunu ve görünen adını belirtmen yeterli.</li>
     </ul>
   </section>
 
