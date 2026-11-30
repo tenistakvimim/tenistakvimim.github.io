@@ -74,8 +74,9 @@
 <script>
   (function () {
     var q = new URLSearchParams(location.search);
-    var kod = (q.get('kod') || '').trim().toUpperCase();
-    if (!/^[A-Z]{3}-\d{4}$/.test(kod)) { document.body.classList.add('invalid'); return; }
+    var kod = (q.get('kod') || '').replace(/\s/g, '').toUpperCase();
+    // Yeni kod: K7QM-X3TP (8 karakter, 0 O 1 I L yok). Eski kod: CAN-3039.
+    if (!/^([A-HJKMNP-Z2-9]{4}-[A-HJKMNP-Z2-9]{4}|[A-Z]{3}-\d{4})$/.test(kod)) { document.body.classList.add('invalid'); return; }
     var scheme = q.get('dev') === '1' ? 'tenistakvimim-dev' : 'tenistakvimim';
     document.getElementById('kod').textContent = kod;
     document.getElementById('open').href = scheme + '://katil?kod=' + encodeURIComponent(kod);
