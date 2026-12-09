@@ -14,7 +14,7 @@
 
   <section class="hero">
     <h1>Gizlilik Politikası</h1>
-    <p>Son güncelleme: 8 Aralık 2026</p>
+    <p>Son güncelleme: 10 Aralık 2026</p>
   </section>
 
   <section class="card">
@@ -24,6 +24,7 @@
       <li><b>Ortak takım</b> özelliğini kullanırsan, takımın maçları takım arkadaşlarınla paylaşılabilsin diye sunucuda tutulur.</li>
       <li><b>Apple ile giriş</b> (iPhone) ve <b>Google ile giriş</b> (Android) isteğe bağlıdır. Giriş yaparsan takvimin yedeklenebilsin diye hesabına kaydedilir.</li>
       <li><b>Telefon takvimi</b> eşitlemesini açarsan maçların telefonundaki ayrı bir “Tenis Takvimim” takvimine yazılır. Takvimin bizim sunucumuza gitmez.</li>
+      <li><b>Tenis Pro</b> isteğe bağlıdır. Ödemeyi Apple alır; kart ya da ödeme bilgin bize ulaşmaz.</li>
       <li>Telefon numarası ya da konum istemez. Reklam, analitik ve takip yoktur.</li>
     </ul>
   </section>
@@ -47,6 +48,17 @@
     <p>Ayarlar → Telefon Takvimi bölümünden açarsan uygulama takvim iznini ister ve maçlarını telefonda ayrı bir “Tenis Takvimim” takvimine yazar. Bu takvim yalnızca telefonundadır: Google hesabına eklenmez, başka cihazlarla eşitlenmez. Senin diğer takvimlerine ve etkinliklerine dokunmaz, onları hiçbir yere göndermez.</p>
     <h3>Widget ve kilit ekranı</h3>
     <p>Ana ekran widget’ı ve maç günü kilit ekranında görünen geri sayım (Android’de kilit ekranında duran bir bildirim), sıradaki maçını telefondaki verinden gösterir. Bunun için sunucuya bir şey gönderilmez.</p>
+  </section>
+
+  <section class="card">
+    <h2>Tenis Pro ve satın alma</h2>
+    <p>Tenis Pro isteğe bağlıdır: aktiviteler, iPhone Takvimi eşitlemesi, widget ve kilit ekranı kartı gibi özellikleri açar. Aylık ya da yıllık abonelik veya ömür boyu tek seferlik satın alma olarak sunulur. Maç takibi, bildirimler ve ortak takım Pro olmadan da çalışır.</p>
+    <h3>Ödeme</h3>
+    <p>Satın alma ve abonelik ödemesi tamamen Apple tarafından, App Store üzerinden alınır. Kart bilgini, Apple Kimliği ayrıntılarını ve ödeme geçmişini görmeyiz ve sunucumuzda saklamayız. Abonelik, süresi dolmadan en az 24 saat önce iptal edilmezse kendiliğinden yenilenir; iptal etmek için iPhone Ayarları → Apple Kimliğin → Abonelikler bölümüne gidersin.</p>
+    <h3>Pro açık mı?</h3>
+    <p>Uygulama, Pro’nun açık olup olmadığını Apple’a (StoreKit) sorar ve sonucu telefonunda tutar. “Satın alımı geri yükle” aynı Apple Kimliğiyle yaptığın satın almaları yeniden okur. Bu bilgi bizim sunucumuza gönderilmez.</p>
+    <h3>Hediye Pro</h3>
+    <p>Pro sana hediye edilecekse Ayarlar → Pro → Hediye Pro’da “Kodu göster”e basarsın. Telefonunda girişsiz bir hesap yoksa bu sırada oluşturulur (yukarıdaki “Anonim hesap” gibi, rastgele bir kimlik) ve kimliğin ilk sekiz hanesi hesap kodu olarak gösterilir. Hediye verilirse sunucuda hesap kimliğin, varsa bitiş tarihi ve hediyeyi veren kişinin yazdığı kısa bir not (örneğin adın) tutulur. Bu kaydı yalnızca senin hesabın okuyabilir. Hesabını sildiğinde ya da hediye geri alındığında bu kayıt da silinir.</p>
   </section>
 
   <section class="card">
@@ -82,14 +94,14 @@
     <ul>
       <li><b>Supabase</b> — ortak takım verilerinin ve takvim yedeğinin tutulduğu veritabanı ve hesap hizmeti.</li>
       <li><b>Expo (EAS Update ve bildirim hizmeti)</b> — uygulama kendi güncellemelerini buradan indirir; ortak takım bildirimleri de bu hizmet üzerinden Apple’a ve Google’a iletilir. Güncelleme isteklerinde senin hakkında bilgi değil, uygulamanın sürümü ve platform bilgisi yer alır.</li>
-      <li><b>Apple</b> — uygulamayı App Store ve TestFlight üzerinden dağıtır, iPhone’a bildirimleri iletir ve Apple ile girişi sağlar; Apple’ın kendi gizlilik politikası geçerlidir.</li>
+      <li><b>Apple</b> — uygulamayı App Store ve TestFlight üzerinden dağıtır, iPhone’a bildirimleri iletir, Apple ile girişi sağlar ve Tenis Pro satın almalarını işler; Apple’ın kendi gizlilik politikası geçerlidir.</li>
       <li><b>Google</b> — uygulamayı Google Play üzerinden dağıtır, Android’e bildirimleri iletir (Firebase Cloud Messaging) ve Google ile girişi sağlar; Google’ın kendi gizlilik politikası geçerlidir.</li>
     </ul>
   </section>
 
   <section class="card">
     <h2>Takip ve reklam</h2>
-    <p>Uygulamada reklam, analitik ya da çökme raporlama aracı yoktur. Verilerin satılmaz, başka uygulamalar ya da sitelerde seni takip etmek için kullanılmaz.</p>
+    <p>Uygulamada reklam, analitik ya da çökme raporlama aracı yoktur. Verilerin satılmaz, başka uygulamalar ya da sitelerde seni takip etmek için kullanılmaz. Tenis Pro’yu satın alman bunu değiştirmez.</p>
   </section>
 
   <section class="card">
@@ -99,6 +111,7 @@
       <li><b>Takımdan ayrıl</b> dediğinde o takımdaki üyeliğin sunucudan silinir; maçlar telefonunda kişisel maç olarak kalır.</li>
       <li>Kaptan <b>Takımı sil</b> dediğinde takım, üyelikler ve takım maçları sunucudan silinir; maçlar herkesin telefonunda kişisel maç olarak kalır.</li>
       <li>Görünen adın, hesabın ve takvim yedeğin, sen silene kadar saklanır.</li>
+      <li>Hediye Pro kaydın, hediye geri alınana ya da hesabın silinene kadar saklanır.</li>
     </ul>
   </section>
 
