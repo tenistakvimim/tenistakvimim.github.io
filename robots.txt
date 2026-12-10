@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /davet/
+Sitemap: https://tenistakvimim.github.io/sitemap.xml

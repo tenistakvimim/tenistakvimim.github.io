@@ -29,3 +29,8 @@ li { margin: 3px 0; }
 .grid .card p { margin: 0; color: var(--muted); font-size: 14px; }
 footer { display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: center; font-size: 14px; color: var(--muted); padding-top: 6px; }
 footer a { color: var(--muted); }
+.btn { align-self: flex-start; background: var(--ball); color: var(--ink); font-weight: 800; text-decoration: none; border-radius: 14px; padding: 12px 18px; margin-top: 4px; }
+.btn:focus-visible, a:focus-visible { outline: 3px solid var(--ball); outline-offset: 3px; }
+.shots .strip { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 2px 10px; margin: 0 -4px; -webkit-overflow-scrolling: touch; }
+.shots .strip img { flex: 0 0 auto; width: min(270px, 62vw); height: auto; border-radius: 18px; scroll-snap-align: start; background: #0f2a70; }
+.shots .muted { margin: 4px 0 0; }
