@@ -39,6 +39,6 @@ footer a { color: var(--muted); }
 .step figure { margin: 12px 0 0; }
 .step img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); background: var(--card); }
 .step .tip { margin: 12px 0 0; padding: 10px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 12px; font-size: 14px; color: var(--muted); }
-.step .tip b { color: var(--ink); margin-right: 6px; }
+.step .tip b { color: var(--fg); margin-right: 6px; }
 .proTag { background: var(--ball); color: var(--ink); font-size: 11px; font-weight: 800; letter-spacing: .06em; border-radius: 6px; padding: 2px 7px; }
 #video video { display: block; width: 100%; max-width: 360px; height: auto; margin: 6px auto 0; border-radius: 18px; background: #0f2a70; }
