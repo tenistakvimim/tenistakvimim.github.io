@@ -1,9 +1,14 @@
-:root { --bg:#F5F6F1; --ink:#12161C; --ball:#D9F24A; --muted:#5B6470; --card:#FFFFFF; --line:#E3E6DE; --on-dark:#DDE1D8; }
+:root { color-scheme: light dark; --bg:#F5F6F1; --fg:#12161C; --ink:#12161C; --text:#2c333c; --ball:#D9F24A; --muted:#5B6470; --card:#FFFFFF; --line:#E3E6DE; --on-dark:#DDE1D8; --rule:#9aa38c; }
+/* Koyu mod: uygulamanın koyu temasıyla aynı renkler. --ink her iki temada koyu panel (hero) rengi kalır. */
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#07080A; --fg:#F2F4F7; --ink:#1A1E25; --text:#C9CFD8; --muted:#9BA3AE; --card:#121418; --line:#23272E; --rule:#5D6570; }
+  .hero { border: 1px solid var(--line); }
+}
 * { box-sizing: border-box; }
 html, body { margin: 0; }
-body { background: var(--bg); color: var(--ink); font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; padding: 24px 16px calc(32px + env(safe-area-inset-bottom)); }
+body { background: var(--bg); color: var(--fg); font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; padding: 24px 16px calc(32px + env(safe-area-inset-bottom)); }
 main { max-width: 680px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
-a { color: var(--ink); text-decoration-color: #9aa38c; text-underline-offset: 3px; }
+a { color: var(--fg); text-decoration-color: var(--rule); text-underline-offset: 3px; }
 .top { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; letter-spacing: -0.01em; }
 .top img { width: 36px; height: 36px; border-radius: 10px; }
 .hero { background: var(--ink); color: #fff; border-radius: 24px; padding: 28px 22px 24px; display: flex; flex-direction: column; gap: 12px; }
@@ -15,7 +20,7 @@ a { color: var(--ink); text-decoration-color: #9aa38c; text-underline-offset: 3p
 .card > :last-child { margin-bottom: 0; }
 h2 { font-size: 19px; letter-spacing: -0.01em; margin: 0 0 8px; }
 h3 { font-size: 16px; margin: 16px 0 4px; }
-p, li { color: #2c333c; }
+p, li { color: var(--text); }
 .muted { color: var(--muted); font-size: 14px; }
 ul { padding-left: 20px; margin: 6px 0; }
 li { margin: 3px 0; }

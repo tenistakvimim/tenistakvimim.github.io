@@ -13,10 +13,14 @@
 <link rel="icon" href="../icon.png">
 <link rel="apple-touch-icon" href="../icon.png">
 <style>
-  :root { --bg:#F5F6F1; --ink:#12161C; --ball:#D9F24A; --muted:#5B6470; --card:#FFFFFF; --line:#E3E6DE; --on-dark:#DDE1D8; }
+  :root { color-scheme: light dark; --bg:#F5F6F1; --fg:#12161C; --ink:#12161C; --ball:#D9F24A; --muted:#5B6470; --card:#FFFFFF; --line:#E3E6DE; --on-dark:#DDE1D8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#07080A; --fg:#F2F4F7; --ink:#1A1E25; --muted:#9BA3AE; --card:#121418; --line:#23272E; }
+    .hero { border: 1px solid var(--line); }
+  }
   * { box-sizing: border-box; }
   html, body { margin: 0; }
-  body { background: var(--bg); color: var(--ink); font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; min-height: 100vh; display: flex; justify-content: center; padding: 24px 16px calc(24px + env(safe-area-inset-bottom)); }
+  body { background: var(--bg); color: var(--fg); font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; min-height: 100vh; display: flex; justify-content: center; padding: 24px 16px calc(24px + env(safe-area-inset-bottom)); }
   main { width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: 14px; }
   .hero { background: var(--ink); color: #fff; border-radius: 24px; padding: 24px 20px 20px; display: flex; flex-direction: column; gap: 12px; }
   .ball { width: 52px; height: 52px; border-radius: 16px; background: var(--ball); display: grid; place-items: center; font-size: 28px; }
