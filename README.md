@@ -18,6 +18,8 @@ and `support.html`, then linking it from the root.
 open the app directly once the app ships with the `applinks:tenistakvimim.github.io`
 associated domain.
 
+`og.png` is the social preview and `img/ss-XX.jpg` the home page gallery; both are generated from the store screenshots (`mobil/scripts/make-site-images.py`). `sitemap.xml` and `robots.txt` live at the root (`/davet/` is not indexed).
+
 All pages share `site.css`. `.nojekyll` keeps `.well-known/` published.
 
 Contact: kmertcansdev@gmail.com

@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gizlilik Politikası · Tenis Takvimim</title>
+<meta name="description" content="Tenis Takvimim gizlilik politikası: neler telefonunda kalır, ortak takım ve Apple ile girişte sunucuya neler kaydedilir, Tenis Pro satın alımı ve hediye Pro.">
+<link rel="canonical" href="https://tenistakvimim.github.io/tr/privacy.html">
 <meta name="theme-color" content="#12161C">
 <link rel="icon" href="../icon.png">
 <link rel="stylesheet" href="../site.css">
@@ -14,7 +16,7 @@
 
   <section class="hero">
     <h1>Gizlilik Politikası</h1>
-    <p>Son güncelleme: 11 Aralık 2026</p>
+    <p>Son güncelleme: 12 Aralık 2026</p>
   </section>
 
   <section class="card">
@@ -25,7 +27,7 @@
       <li><b>Apple ile giriş</b> (iPhone) ve <b>Google ile giriş</b> (Android) isteğe bağlıdır. Giriş yaparsan takvimin yedeklenebilsin diye hesabına kaydedilir.</li>
       <li><b>Telefon takvimi</b> eşitlemesini açarsan maçların telefonundaki ayrı bir “Tenis Takvimim” takvimine yazılır. Takvimin bizim sunucumuza gitmez.</li>
       <li><b>Tenis Pro</b> isteğe bağlıdır. Ödemeyi Apple alır; kart ya da ödeme bilgin bize ulaşmaz.</li>
-      <li>Telefon numarası ya da konum istemez. Reklam, analitik ve takip yoktur.</li>
+      <li>Telefon numarası ya da konum istemez. Reklam, kullanım analitiği ve takip yoktur. Uygulama çökerse ya da hata verirse anonim bir hata raporu gönderilir (aşağıda “Çökme ve hata raporları”).</li>
     </ul>
   </section>
 
@@ -90,10 +92,17 @@
   </section>
 
   <section class="card">
+    <h2>Çökme ve hata raporları</h2>
+    <p>Uygulama çöktüğünde ya da bir işlem beklenmedik biçimde hata verdiğinde (örneğin bildirimler kurulamadığında) bize anonim bir hata raporu gider; böylece sorunu bulup düzeltebiliriz. Rapor şunları içerir: uygulamanın sürümü, telefon modeli ve işletim sistemi sürümü, hatanın türü ve hangi kod satırında oluştuğu.</p>
+    <p>Rapora <b>senin adın, e-postan, kullanıcı kimliğin, maçların, rakip ve takım adların, notların, konumun ya da takvim içeriğin eklenmez</b>; ekran görüntüsü alınmaz. IP adresin saklanmaz; ancak Sentry, bağlantıdan hatanın geldiği yaklaşık ülkeyi ve şehri türetip rapora ekleyebilir. Raporlar yalnızca hataları ayıklamak için kullanılır, reklam ya da analitik için kullanılmaz ve en fazla 90 gün saklanır. Telefonun çevrimdışı olması gibi ağ hataları gönderilmez.</p>
+  </section>
+
+  <section class="card">
     <h2>Verini kim işliyor</h2>
     <ul>
       <li><b>Supabase</b> — ortak takım verilerinin ve takvim yedeğinin tutulduğu veritabanı ve hesap hizmeti.</li>
       <li><b>Expo (EAS Update ve bildirim hizmeti)</b> — uygulama kendi güncellemelerini buradan indirir; ortak takım bildirimleri de bu hizmet üzerinden Apple’a ve Google’a iletilir. Güncelleme isteklerinde senin hakkında bilgi değil, uygulamanın sürümü ve platform bilgisi yer alır.</li>
+      <li><b>Sentry</b> (Functional Software, Inc.) — yukarıdaki çökme ve hata raporlarını alır; Sentry’nin kendi gizlilik politikası geçerlidir.</li>
       <li><b>Apple</b> — uygulamayı App Store ve TestFlight üzerinden dağıtır, iPhone’a bildirimleri iletir, Apple ile girişi sağlar ve Tenis Pro satın almalarını işler; Apple’ın kendi gizlilik politikası geçerlidir.</li>
       <li><b>Google</b> — uygulamayı Google Play üzerinden dağıtır, Android’e bildirimleri iletir (Firebase Cloud Messaging) ve Google ile girişi sağlar; Google’ın kendi gizlilik politikası geçerlidir.</li>
     </ul>
@@ -101,7 +110,7 @@
 
   <section class="card">
     <h2>Takip ve reklam</h2>
-    <p>Uygulamada reklam, analitik ya da çökme raporlama aracı yoktur. Verilerin satılmaz, başka uygulamalar ya da sitelerde seni takip etmek için kullanılmaz. Tenis Pro’yu satın alman bunu değiştirmez.</p>
+    <p>Uygulamada reklam ve kullanım analitiği yoktur; yalnızca yukarıda anlatılan anonim çökme ve hata raporları gönderilir. Verilerin satılmaz, başka uygulamalar ya da sitelerde seni takip etmek için kullanılmaz. Tenis Pro’yu satın alman bunu değiştirmez.</p>
   </section>
 
   <section class="card">
@@ -111,6 +120,7 @@
       <li><b>Takımdan ayrıl</b> dediğinde o takımdaki üyeliğin sunucudan silinir; maçlar telefonunda kişisel maç olarak kalır.</li>
       <li>Kaptan <b>Takımı sil</b> dediğinde takım, üyelikler ve takım maçları sunucudan silinir; maçlar herkesin telefonunda kişisel maç olarak kalır.</li>
       <li>Görünen adın, hesabın ve takvim yedeğin, sen silene kadar saklanır.</li>
+      <li>Çökme ve hata raporları en fazla 90 gün saklanır.</li>
       <li>Hediye Pro kaydın, hediye geri alınana ya da hesabın silinene kadar saklanır.</li>
     </ul>
   </section>
